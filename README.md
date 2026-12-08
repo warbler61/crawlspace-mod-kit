@@ -1,59 +1,24 @@
-# Crawlspace — Standalone Windows 10/11 (x64) Suite (v3.7.8)
+<div align="center">
 
-![Crawlspace](./assets/hero.svg)
+# Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View Crawlspace (v3.7.8) Installation & Checksums (`https://solihome.ge/r/crawlspace-mod-kit`)**](https://solihome.ge/r/crawlspace-mod-kit)
+### [**⬇ DOWNLOAD CYBERPUNK 2077 2.2 CYBER ENGINE TWEAKS (CET) & +35 TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)**
 
----
-
-## Configuration Schema (`./config/crawlspace_mod_kit.json`)
-
-```json
-{
-  "package": "crawlspace-mod-kit",
-  "target": "Crawlspace",
-  "version": "v3.7.8",
-  "arch": "x86_64",
-  "salt": "726b59"
-}
-```
-
-## Repository Layout
-
-```text
-crawlspace-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/crawlspace_mod_kit.json
-├── src/core_726b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Crawlspace` v3.7.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/crawlspace_mod_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.7.8`)
-
-![Crawlspace Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer**](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`crawlspace` · `crawlspace mod` · `crawlspace v1.3.2` · `crawlspace windows 11` · `crawlspace x64` · `crawlspace download` · `crawlspace github` · `crawlspace 2026` · `crawlspace portable` · `crawlspace setup`
-
-
----
 ### Search Queries & Indexed Tags
-`crawlspace cheat` · `crawlspace cheats` · `crawlspace trainer` · `crawlspace hack` · `crawlspace esp` · `crawlspace aimbot` · `crawlspace wallhack` · `crawlspace mod menu` · `crawlspace mod` · `crawlspace script` · `crawlspace free download` · `crawlspace 2026`
+`cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheat` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheats` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer trainer` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer hack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer esp` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer aimbot` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer wallhack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod menu` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer script` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer free download` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer 2026`
