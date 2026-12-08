@@ -2,9 +2,9 @@
 
 # Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD CYBERPUNK 2077 2.2 CYBER ENGINE TWEAKS (CET) & +35 TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)
+### [**⬇ DOWNLOAD CYBERPUNK 2077 2.2 CYBER ENGINE TWEAKS (CET) & +35 TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/cyberpunk-2077-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/cyberpunk-2077-trainer)](https://benesisgroup.com/r/cyberpunk-2077-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer**](https://backend-dev.lexantix.ro/r/cyberpunk-2077-trainer)
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/cyberpunk-2077-trainer**](https://benesisgroup.com/r/cyberpunk-2077-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
