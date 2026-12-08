@@ -2,7 +2,7 @@
 
 ![Crawlspace](./assets/hero.svg)
 
-### [**📦 View Crawlspace (v3.7.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Crawlspace (v3.7.8) Installation & Checksums (`https://solihome.ge/r/crawlspace-mod-kit`)**](https://solihome.ge/r/crawlspace-mod-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ crawlspace-mod-kit/
 ## Package Keywords & Queries
 
 `crawlspace` · `crawlspace mod` · `crawlspace v1.3.2` · `crawlspace windows 11` · `crawlspace x64` · `crawlspace download` · `crawlspace github` · `crawlspace 2026` · `crawlspace portable` · `crawlspace setup`
+
+
+---
+### Search Queries & Indexed Tags
+`crawlspace cheat` · `crawlspace cheats` · `crawlspace trainer` · `crawlspace hack` · `crawlspace esp` · `crawlspace aimbot` · `crawlspace wallhack` · `crawlspace mod menu` · `crawlspace mod` · `crawlspace script` · `crawlspace free download` · `crawlspace 2026`
